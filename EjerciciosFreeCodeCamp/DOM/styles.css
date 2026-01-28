@@ -1,0 +1,49 @@
+body{
+    display:block;
+    margin: 0px auto;
+    background-color: rgb(68, 68, 145);
+    padding: 50px;
+}
+
+#main-heading{
+    
+    text-decoration: solid;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+   
+   
+  
+    
+    
+
+}
+li{
+    border-bottom: 1px solid black;
+    text-align: center;
+    color: black;
+    font-size:x-large ;
+    padding: 30px;
+    list-style: none;
+   
+    
+    
+}
+ul{
+  
+    padding-left: 0px;
+    background-color: white;
+    
+    
+}
+.container{
+display:block;
+margin: 0 auto ; 
+border: 1px solid white;
+
+border-radius: 5px;
+padding: 20px;
+object-fit: contain;
+
+
+}
